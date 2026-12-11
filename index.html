@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Gerenciador De Estudos</title>
+</head>
+<body>
+   <section id="tela-inicial">
+   <h1>Seja Bem Vindo ao seu<br>Gerenciador de Estudos</h1>
+   <p>Organize suas tarefas e acompanhe seus estudos!</p>
+   <button id="botao-continuar">CONTINUAR</button>
+   </section>
+
+<section id="painel-principal">
+
+<div id="estatisticas">
+
+ <div>
+ <h2>Total
+ <span id="total-tarefas">0</span></h2>
+ </div>
+
+
+<div>
+<h2>Pendentes
+<span id="tarefas-pendentes">0</span></h2>
+</div>
+
+<div>
+<h2>Concluidas
+<span id="tarefas-concluidas">0</span></h2>
+</div>
+
+</div>
+
+<section id="tarefas"></section>
+<h2>Nova tarefa</h2>
+
+<label for="nometarefa">Nome da Tarefa:</label>
+
+<input 
+type="text"
+id="nometarefa"
+placeholder="Digite o titulo da tarefa">
+
+<label for="descricao">Descricao da tarefa:</label>
+
+<textarea
+id="descricao"
+placeholder="Descreva sua tarefa"
+></textarea>
+
+<label for="prioridade">Prioridade:</label>
+
+<select id="prioridade">
+   <option value="baixa">baixa</option>
+   <option value="media">media</option>
+   <option value="alta">alta</option>
+</select>
+
+<label for="data">Prazo</label>
+
+<input 
+type="date" 
+id="data">
+
+<button id="cadastrarbotao">CADASTRAR</button>
+
+</section>
+
+<section id="minhastarefas">
+
+<label for="pesquisa">Pesquisar tarefas</label>
+
+<imput
+type="text"
+id="pesquisa"
+placeholder="Digite o nome da tarefa..."></imput>
+
+<label for="filtro-status">Qual status?</label>
+
+<select id="filtro-status">
+
+<option value="todas">Todas</option>
+<option value="pendentes">Pendentes</option>
+<option value="concluidas">Concluidas</option>
+
+<h2> Minhas Tarefas</h2>
+
+<ul
+ id="lista-tarefas">
+   <p>nenhuma tarefa cadastrada ainda!</p>
+</ul>
+
+</select>
+
+</section>
+
+
+
+
+
+</body>
+</html>
