@@ -1,0 +1,1 @@
+Gerenciador de Estudos é um projeto desenvolvido para praticar JavaScript, HTML e CSS, com o objetivo de organizar tarefas e acompanhar atividades de estudo. Também faz parte do meu processo de aprendizado em desenvolvimento web.
