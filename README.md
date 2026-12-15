@@ -1,1 +1,2 @@
-Gerenciador de Estudos é um projeto desenvolvido para praticar JavaScript, HTML e CSS, com o objetivo de organizar tarefas e acompanhar atividades de estudo. Também faz parte do meu processo de aprendizado em desenvolvimento web.
+Gerenciador de Tarefas 
+O Gerenciador de Tarefas é uma aplicação web desenvolvida com HTML, CSS e JavaScript, com o objetivo de facilitar a organização da rotina, o gerenciamento de tarefas e o acompanhamento das atividades. O projeto também faz parte do meu processo de aprendizado em desenvolvimento web, permitindo colocar em prática os conhecimentos adquiridos e explorar novas funcionalidades.
