@@ -5,6 +5,7 @@
 }
 
 body {
+  
   font-family: Arial;
   background-color: rgb(245, 245, 248);
   color: rgb(60, 60, 60);
@@ -23,6 +24,8 @@ body {
    text-align: center;
    padding: 24px;
    flex-direction: column;
+   transition: 0.3s;
+   
 }
 
 #botao-continuar {
@@ -63,6 +66,9 @@ body {
   margin: auto;
   border-radius: 12px;
   box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
 }
 
 #estatisticas {
@@ -193,8 +199,20 @@ select:focus {
   box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25);
 }
 
-.oculto {
+#tela-inicial.oculto {
+  transform: translateY(-40px);
+  opacity: 0;
+}
+
+#painel-principal.oculto {
+  
+  
   display: none;
+}
+
+#painel-principal.visivel {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 @media (max-width: 400px) {
@@ -209,5 +227,36 @@ select:focus {
   font-weight: 700;
   color: #6366F1;
   margin-top: 3px;
+}
+
+#notificacao {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  background-color: rgb(254, 252, 252);
+  font-weight: 800;
+  padding: 20px;
+  font-size: 13px;
+  width: 90%;
+  max-width: 400px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#notificacao.visivel {
+  opacity: 1;
+  visibility: visible;
+}
+
+#notificacao.erro {
+  color: #DC2626;
+}
+
+#notificacao.sucesso {
+  color: #16A34A
 }
 

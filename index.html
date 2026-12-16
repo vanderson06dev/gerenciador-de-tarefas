@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
     <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Gerenciador De Estudos</title>
+    <title>Gerenciador De Tarefas</title>
 </head>
 <body>
 
@@ -55,7 +56,7 @@
 
    </svg>
 
-   <h1 id="welcome">Sua rotina em um so lugar!</h1>
+   <h1 id="welcome">Sua rotina em um só lugar!</h1>
 
    <p>Organize suas tarefas e acompanhe seus estudos!</p>
 
@@ -63,7 +64,7 @@
    
    </section>
 
-<section id="painel-principal">
+<section id="painel-principal" class="oculto">
 
 <div id="estatisticas">
 
@@ -79,7 +80,7 @@
 </div>
 
 <div>
-<h2>Concluidas
+<h2>Concluídas
 <span id="tarefas-concluidas">0</span></h2>
 </div>
 
@@ -94,10 +95,10 @@
 
 <input 
 type="text"
-id="nometarefa"
-placeholder="Digite o titulo da tarefa">
+id="nome-tarefa"
+placeholder="Digite o título da tarefa">
 
-<label for="descricao">Descricao da tarefa:</label>
+<label for="descricao">Descrição da tarefa:</label>
 
 <textarea
 id="descricao"
@@ -107,9 +108,9 @@ placeholder="Descreva sua tarefa"
 <label for="prioridade">Prioridade:</label>
 
 <select id="prioridade">
-   <option value="baixa">baixa</option>
-   <option value="media">media</option>
-   <option value="alta">alta</option>
+   <option value="baixa">Baixa</option>
+   <option value="media">Média</option>
+   <option value="alta">Alta</option>
 </select>
 
 <label for="data">Prazo</label>
@@ -137,7 +138,7 @@ placeholder="Digite o nome da tarefa...">
 
 <option value="todas">Todas</option>
 <option value="pendentes">Pendentes</option>
-<option value="concluidas">Concluidas</option>
+<option value="concluidas">Concluídas</option>
 
 </select>
 
@@ -156,6 +157,12 @@ placeholder="Digite o nome da tarefa...">
 </section>
 
 </section>
+
+
+
+<div id="notificacao"></div>
+
+<script src="script.js"></script>
 
 </body>
 
